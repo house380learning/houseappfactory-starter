@@ -1,5 +1,3 @@
-vault-commands.sh
-```bash
 #!/usr/bin/env bash
 set -euo pipefail
 
@@ -17,5 +15,3 @@ vault policy write houseappfactory vault-policy.hcl
 vault kv put secret/houseappfactory/db DATABASE_URL="postgres://user:pass@localhost:5432/houseapp?sslmode=disable"
 
 echo "Vault policy and demo secret created."
-
-```

@@ -1,4 +1,4 @@
-```markdown
+
 # CI/CD Pipeline for houseappfactory
 
 ## Stages
@@ -23,5 +23,3 @@
 - Do not store secrets in repo.
 - Use Vault with least-privilege policies.
 - Jenkins retrieves short-lived tokens from Vault for deployment steps.
-
-```

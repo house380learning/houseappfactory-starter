@@ -1,6 +1,5 @@
-houseappfactory-starter/go.mod
-```go
-module github.com/example/houseappfactory
+
+module github.com/house380learning/houseappfactory-starter
 
 go 1.20
 
@@ -9,4 +8,3 @@ require (
     github.com/stretchr/testify v1.8.4
 )
 
-```
